@@ -11,12 +11,14 @@ SCK → GPIO 5   (Clock)
 DIN → GPIO 6   (Data In)
 ```
 
-## 🔊 AMPLIFICADOR MAX98357A (I2S Output)
+## 🔊 AMPLIFICADOR HW-104 (Classe D Simples)
 ```
-DOUT → GPIO 7   (Data Out)
-BCLK → GPIO 15  (Bit Clock)
-LRCK → GPIO 16  (Left/Right Clock)
+VCC → 5V  ou 12V (alimentação)
+GND → GND (terra)
+IN  → GPIO 7 (entrada de áudio)
 ```
+
+**Nota:** HW-104 é analógico simples. O ESP32 precisa conversor DAC ou PWM para áudio.
 
 ## 📺 DISPLAY GC9A01 (SPI)
 ```
