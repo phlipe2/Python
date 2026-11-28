@@ -20,14 +20,14 @@ IN  → GPIO 7 (entrada de áudio)
 
 **Nota:** HW-104 é analógico simples. O ESP32 precisa conversor DAC ou PWM para áudio.
 
-## 📺 DISPLAY GC9A01 (SPI)
+## 📺 DISPLAY ST7735 84x84 (SPI)
 ```
-MOSI → GPIO 47  (SDA - dados)
-CLK  → GPIO 21  (SCL - clock)
-DC   → GPIO 40  (Data/Command)
-CS   → GPIO 41  (Chip Select)
-RST  → GPIO 45  (Reset)
-BL   → GPIO 42  (Backlight)
+DIN   → GPIO 47  (MOSI - dados)
+CLK   → GPIO 21  (clock)
+DC    → GPIO 40  (Data/Command)
+CE    → GPIO 41  (Chip Enable)
+RST   → GPIO 45  (Reset)
+LIGHT → GPIO 42  (Backlight)
 ```
 
 ## 🔘 BOTÃO
